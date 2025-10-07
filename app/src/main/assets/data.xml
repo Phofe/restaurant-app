@@ -1,0 +1,32 @@
+<restaurants>
+    <restaurant>
+        <name>Hotel Kobourou</name>
+        <cuisine>Quick Bites + Casual Dining -</cuisine>
+        <rating>3.0</rating>
+        <desc>Hotel Kobourou is known for good value, quick service, tasty combos, reasonable prices and meals. Its popular dishes include Sambhar, Masala Dosa, Chutneys, Vada and Coffee</desc>
+        <addr>Parakou, Zongo au de la RNIE N°2 en direction de N'dali A 300 metres du carrefour Al-Houda, Parakou Bénin</addr>
+        <phno>+22962012200</phno>
+        <capacity>150</capacity>
+        <approxcost>50000</approxcost>
+    </restaurant>
+    <restaurant>
+        <name>Les Secrets de la Vielle Marmites</name>
+        <cuisine>Mets africains - Européens</cuisine>
+        <rating>4.5</rating>
+        <desc>Très bonne cuisine africaine et occidentale, grand choix de bonnes recettes, bonne qualité et portions très généreuses. Ses plats phares comprennent le Crispy Chilli Mushroom, le Tom Yum Goong, le Mint Lime Cooler, le poisson pané, les nouilles sautées à la poêle.</desc>
+        <addr>Rocade NW, Parakou Bénin</addr>
+        <phno>+22966222939</phno>
+        <capacity>60</capacity>
+        <approxcost>10000</approxcost>
+    </restaurant>
+    <restaurant>
+        <name>SOLEIL D'AFRIQUE</name>
+        <cuisine>Casual Dining - BBQ</cuisine>
+        <rating>4.6</rating>
+        <desc>SOLEIL D'AFRIQUE est connu pour son concept de barbecue intérieur qui propose une expérience de grillades « à faire soi-même » à chaque table. Ses plats populaires incluent les ailes de poulet Peri Peri, le Paneer Grill, les pommes de terre, le maïs croustillant.</desc>
+        <addr>9JFF+RPQ, RNIE2, Parakou</addr>
+        <phno>+229 97 31 03 64</phno>
+        <capacity>150</capacity>
+        <approxcost>25000</approxcost>
+    </restaurant>
+</restaurants>

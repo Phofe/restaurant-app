@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Restaurant</string>
+    <string name="welcome_msg">BIENVENUE!</string>
+    <string name="button_msg">Cliquez ici pour commencer</string>
+    <string name="logo_desc">logo</string>
+    <string name="temp">Suivant</string>
+    <string name="place_desc">Description: </string>
+    <string name="makeresbutton">Faire une reservation</string>
+    <string name="contactbutton">Contacter Nous</string>
+    <string name="view_menu">Voir le menu</string>
+    <string name="send_email">Envoyer un email</string>
+    <string name="contact_header">Nous contacter</string>
+    <string name="todo">icon</string>
+    <string name="email_body">Enter the body of the email</string>
+
+    <string name="name_label">Nom :</string>
+    <string name="phone_label">Téléphone :</string>
+    <string name="seatcount_label">Nombre de places :</string>
+    <string name="time_label">Time :</string>
+    <string name="booking_label">Faites votre Reservation</string>
+    <string name="book_button">Reservé</string>
+
+    <string name="time_prompt">Choisissez votre heure</string>
+    <string-array name="time_arrays">
+        <item>12:00 PM</item>
+        <item>12:30 PM</item>
+        <item>1:00 PM</item>
+        <item>7:30 PM</item>
+        <item>8:00 PM</item>
+        <item>8:30 PM</item>
+    </string-array>
+
+
+    <string name="name">Noms</string>
+    <string name="description">Description</string>
+    <string name="price">Prix</string>
+
+    <string-array name="names">
+        <item>Kobourou city hotel</item>
+        <item>Secret de la vielle marmite</item>
+        <item>Soleil D\'afrique</item>
+    </string-array>
+
+    <string-array name="rating">
+        <item>4.2/5.0</item>
+        <item>3.0/5.0</item>
+        <item>4.6/5.0</item>
+    </string-array>
+
+    <string-array name="descriptions">
+        <item>Africain, européen, asiatique</item>
+        <item>Africain, européen, asiatique, Fast food</item>
+        <item>Africain, européen, asiatique, BBQ, Desserts</item>
+    </string-array>
+
+    <string-array name="items_o">
+        <item>Bol de riz </item>
+        <item>Bol de nouilles</item>
+        <item>Bol  Goliath</item>
+        <item>Combo non végétarien toutes épices</item>
+    </string-array>
+
+    <string-array name="prices_o">
+        <item>CFA2200</item>
+        <item>CFA2200</item>
+        <item>CFA2300</item>
+        <item>CFA5100</item>
+    </string-array>
+
+    <string-array name="descriptions_o">
+        <item>Riz frit aux légumes + Mélange de sauce schezwan aux légumes + Momos aux légumes (2 pièces)</item>
+        <item>Nouilles végétariennes Hakka + Légumes du jardin épicés + Momos végétariens (2 pièces)</item>
+        <item>Poulet Goliath + Omelette + Crackers</item>
+        <item>Riz/nouilles frits + Sauce + Sucette au poulet (3 pièces) + Brownie au chocolat</item>
+    </string-array>
+
+    <string-array name="items_s">
+        <item>Frites au beurre et à l\'ail</item>
+        <item>Ablo au poisson</item>
+        <item>Spaguetti Bognolaise </item>
+        <item>Dinner Spéciale</item>
+    </string-array>
+
+    <string-array name="prices_s">
+        <item>CFA720</item>
+        <item>CFA18000</item>
+        <item>CFA10000</item>
+        <item>CFA16700</item>
+    </string-array>
+
+    <string-array name="descriptions_s">
+        <item>Viande de port moelleux et grillé (2 pièces)</item>
+        <item>Piron riche avec 8 à 12 morceaux de viande de poulet</item>
+        <item>Viande de boeuf rôti à la Goldren avec garniture à l\'oignon</item>
+        <item>Igname pilé (2 ps) +Sauce césame + Fromage (2 morceaux) + Viande de poulet (2 morceaux)</item>
+    </string-array>
+
+    <string-array name="items_b">
+        <item>Coffret BBQ</item>
+        <item>Boîte repas (végétarienne)</item>
+        <item>Boîte  grillades</item>
+    </string-array>
+
+    <string-array name="prices_b">
+        <item>CFA4500</item>
+        <item>CFA3000</item>
+        <item>CFA4000</item>
+    </string-array>
+
+    <string-array name="descriptions_b">
+        <item>Crevettes BBQ côtières + poisson à l\'ail et au piment + poulet épicé + dessert + brownie au chocolat</item>
+        <item>2 entrées végétariennes au choix + Paneer Tikka + Rouleau de fromage de maïs + Gâteau de riz + N\'importe quel curry</item>
+        <item>4 brochettes grillées succulentes + plats signatures frits croustillants + dessert + pain (2 morceaux)</item>
+    </string-array>
+</resources>
